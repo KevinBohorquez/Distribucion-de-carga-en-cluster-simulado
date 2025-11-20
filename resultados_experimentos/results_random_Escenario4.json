@@ -1,0 +1,512 @@
+[
+  {
+    "timestamp": "2025-11-20T14:40:56.171171",
+    "run_id": 1,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 7966083,
+    "execution_time_seconds": 1.5502190589904785,
+    "metrics": {
+      "makespan": 305.3,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 89.59711758925647,
+      "load_variance": 74.57575839178762,
+      "avg_latency": 105.0711
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:40:57.615427",
+    "run_id": 2,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 2698303,
+    "execution_time_seconds": 1.1620988845825195,
+    "metrics": {
+      "makespan": 296.9,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.14550353654428,
+      "load_variance": 35.91866146656801,
+      "avg_latency": 103.9681
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:40:58.873834",
+    "run_id": 3,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 4508473,
+    "execution_time_seconds": 1.1521964073181152,
+    "metrics": {
+      "makespan": 326.4,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 83.80514705882354,
+      "load_variance": 97.5768784842368,
+      "avg_latency": 105.1931
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:40:59.852329",
+    "run_id": 4,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 8520782,
+    "execution_time_seconds": 0.9077234268188477,
+    "metrics": {
+      "makespan": 287.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 95.32404181184668,
+      "load_variance": 19.538127208051574,
+      "avg_latency": 104.93960000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:00.912590",
+    "run_id": 5,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 5343520,
+    "execution_time_seconds": 0.9608283042907715,
+    "metrics": {
+      "makespan": 298.1,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 91.77457229117745,
+      "load_variance": 30.167759333657482,
+      "avg_latency": 104.1733
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:01.997622",
+    "run_id": 6,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 36250,
+    "execution_time_seconds": 0.9840712547302246,
+    "metrics": {
+      "makespan": 295.9,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.45691111862115,
+      "load_variance": 31.422524415862124,
+      "avg_latency": 104.3737
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:03.356115",
+    "run_id": 7,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 9484958,
+    "execution_time_seconds": 1.255688190460205,
+    "metrics": {
+      "makespan": 343.2,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 79.70862470862471,
+      "load_variance": 176.50503148754905,
+      "avg_latency": 104.70219999999999
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:04.349606",
+    "run_id": 8,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 7424698,
+    "execution_time_seconds": 0.8892052173614502,
+    "metrics": {
+      "makespan": 296.1,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.38095238095238,
+      "load_variance": 23.195427761165337,
+      "avg_latency": 104.13210000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:05.785392",
+    "run_id": 9,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 2467772,
+    "execution_time_seconds": 1.326756238937378,
+    "metrics": {
+      "makespan": 355.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 77.07605633802817,
+      "load_variance": 144.26388414997024,
+      "avg_latency": 104.9848
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:06.904497",
+    "run_id": 10,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 7362484,
+    "execution_time_seconds": 1.017845630645752,
+    "metrics": {
+      "makespan": 287.6,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 95.13212795549374,
+      "load_variance": 17.34028292269629,
+      "avg_latency": 104.7325
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:08.328773",
+    "run_id": 11,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 333644,
+    "execution_time_seconds": 1.3270082473754883,
+    "metrics": {
+      "makespan": 319.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 85.75548589341693,
+      "load_variance": 83.8728392999283,
+      "avg_latency": 103.817
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:09.482724",
+    "run_id": 12,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 2185291,
+    "execution_time_seconds": 1.0372083187103271,
+    "metrics": {
+      "makespan": 321.2,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 85.16189290161893,
+      "load_variance": 82.4839603665582,
+      "avg_latency": 104.23939999999999
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:10.574932",
+    "run_id": 13,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 5697677,
+    "execution_time_seconds": 1.0135705471038818,
+    "metrics": {
+      "makespan": 304.4,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 89.87516425755584,
+      "load_variance": 65.34359831537797,
+      "avg_latency": 104.9316
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:11.735445",
+    "run_id": 14,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 1682408,
+    "execution_time_seconds": 1.0529723167419434,
+    "metrics": {
+      "makespan": 309.4,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 88.41628959276018,
+      "load_variance": 127.61802249615468,
+      "avg_latency": 104.65010000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:12.846229",
+    "run_id": 15,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 3128462,
+    "execution_time_seconds": 1.0288710594177246,
+    "metrics": {
+      "makespan": 318.9,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 85.78237692066479,
+      "load_variance": 122.54833736343407,
+      "avg_latency": 104.79780000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:13.891042",
+    "run_id": 16,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 3763023,
+    "execution_time_seconds": 0.9509150981903076,
+    "metrics": {
+      "makespan": 300.8,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 90.95079787234042,
+      "load_variance": 83.19896941489374,
+      "avg_latency": 105.4768
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:14.972454",
+    "run_id": 17,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 1487913,
+    "execution_time_seconds": 0.9915173053741455,
+    "metrics": {
+      "makespan": 316.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 86.57594936708861,
+      "load_variance": 107.24659509693961,
+      "avg_latency": 106.18560000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:16.018433",
+    "run_id": 18,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 9909696,
+    "execution_time_seconds": 0.9455351829528809,
+    "metrics": {
+      "makespan": 304.7,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 89.78667541844437,
+      "load_variance": 70.90680530780816,
+      "avg_latency": 104.7908
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:17.136952",
+    "run_id": 19,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 1858235,
+    "execution_time_seconds": 1.0108449459075928,
+    "metrics": {
+      "makespan": 330.1,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 82.87791578309603,
+      "load_variance": 173.5966656024204,
+      "avg_latency": 105.74380000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:18.146487",
+    "run_id": 20,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 6708425,
+    "execution_time_seconds": 0.9088900089263916,
+    "metrics": {
+      "makespan": 306.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 89.39869281045752,
+      "load_variance": 29.202699816309995,
+      "avg_latency": 104.71289999999999
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:19.054921",
+    "run_id": 21,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 1780652,
+    "execution_time_seconds": 0.8197801113128662,
+    "metrics": {
+      "makespan": 294.5,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.88964346349745,
+      "load_variance": 33.53044641287208,
+      "avg_latency": 105.0916
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:20.233065",
+    "run_id": 22,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 5323468,
+    "execution_time_seconds": 1.0807464122772217,
+    "metrics": {
+      "makespan": 334.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 81.91017964071857,
+      "load_variance": 128.71218042956008,
+      "avg_latency": 105.66789999999999
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:21.252049",
+    "run_id": 23,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 5396857,
+    "execution_time_seconds": 0.9317803382873535,
+    "metrics": {
+      "makespan": 309.2,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 88.46701164294954,
+      "load_variance": 39.87655829256819,
+      "avg_latency": 104.2356
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:22.287670",
+    "run_id": 24,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 340826,
+    "execution_time_seconds": 0.9489607810974121,
+    "metrics": {
+      "makespan": 309.3,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 88.4448755253799,
+      "load_variance": 51.09943931255344,
+      "avg_latency": 104.11319999999999
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:23.457025",
+    "run_id": 25,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 532296,
+    "execution_time_seconds": 1.0649755001068115,
+    "metrics": {
+      "makespan": 332.3,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 82.32320192597051,
+      "load_variance": 174.05552759748414,
+      "avg_latency": 105.356
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:24.457967",
+    "run_id": 26,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 5924299,
+    "execution_time_seconds": 0.9181773662567139,
+    "metrics": {
+      "makespan": 295.1,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.70077939681464,
+      "load_variance": 67.27692029799724,
+      "avg_latency": 105.34060000000001
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:25.429595",
+    "run_id": 27,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 3162893,
+    "execution_time_seconds": 0.8850843906402588,
+    "metrics": {
+      "makespan": 295.0,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 92.73220338983052,
+      "load_variance": 22.64020683711575,
+      "avg_latency": 104.3062
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:26.408893",
+    "run_id": 28,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 3918335,
+    "execution_time_seconds": 0.899601936340332,
+    "metrics": {
+      "makespan": 290.7,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 94.10388716890265,
+      "load_variance": 25.545777608323284,
+      "avg_latency": 104.2983
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:27.513067",
+    "run_id": 29,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 4305139,
+    "execution_time_seconds": 0.999267578125,
+    "metrics": {
+      "makespan": 298.5,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 91.64489112227805,
+      "load_variance": 55.78516816354242,
+      "avg_latency": 104.3151
+    },
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-11-20T14:41:28.505370",
+    "run_id": 30,
+    "algorithm": "random",
+    "scenario": "Escenario4",
+    "seed": 756729,
+    "execution_time_seconds": 0.9105417728424072,
+    "metrics": {
+      "makespan": 315.7,
+      "completed_tasks": 1000,
+      "total_tasks": 1000,
+      "avg_cpu_utilization": 86.65188470066519,
+      "load_variance": 78.13683415559235,
+      "avg_latency": 105.4344
+    },
+    "status": "success"
+  }
+]
