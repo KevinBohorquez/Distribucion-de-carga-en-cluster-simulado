@@ -113,17 +113,12 @@ class SimulationEngine:
         
         self.pending_tasks = remaining_tasks
         
-        # Asignar una tarea por tick para evitar sobrecarga
-        if tasks_to_assign:
-            task = tasks_to_assign[0]
+        # Asignar TODAS las tareas cuyo tiempo de llegada ya pasó
+        for task in tasks_to_assign:
             node = self.algorithm.select_node(self.nodes, task)
             task.assigned_time = self.simulation_time
             task.assigned_node_id = node.id
             node.add_task(task)
-            
-            # Volver a añadir las tareas restantes
-            if len(tasks_to_assign) > 1:
-                self.pending_tasks = tasks_to_assign[1:] + self.pending_tasks
         
         # 3. Actualizar métricas
         self._update_metrics()

@@ -39,6 +39,15 @@ class SimulatorApp(ctk.CTk):
         self.custom_tasks = []
         self.custom_num_tasks = 100
         
+        # Configuración de llegada de tareas
+        self.arrival_config = {
+            'type': 'instant',  # 'instant', 'constant', 'peaks'
+            'rate': 1.0,  # tareas por segundo (para constant)
+            'intensity': 12,  # tareas por tick (para peaks)
+            'duration': 10,  # segundos (para peaks)
+            'num_peaks': 1  # cantidad de picos
+        }
+        
         self._load_scenarios()
         
         self.container = ctk.CTkFrame(self, fg_color=self.colors['bg_dark'])
@@ -58,6 +67,7 @@ class SimulatorApp(ctk.CTk):
             if not os.path.exists(data_path):
                 data_path = os.path.join('data', 'escenarios_simulados_actualizado.xlsx')
             self.scenario_loader = ScenarioLoader(data_path)
+            print(f"✓ Escenarios cargados desde: {data_path}")
         except Exception as e:
             print(f"Error: {e}")
             self.scenario_loader = None
@@ -409,16 +419,19 @@ class SimulatorApp(ctk.CTk):
                 
                 self.custom_tasks = []
                 
+                # Generar arrival times según la configuración
+                arrival_times = self._generate_arrival_times(n)
+                
                 if dist_var.get() == "Uniforme":
                     size = int(uniform_entry.get())
                     for i in range(n):
-                        self.custom_tasks.append(Task(size, "normal", i * 0.05))
+                        self.custom_tasks.append(Task(size, "normal", arrival_times[i]))
                 else:
                     mn = int(min_entry.get())
                     mx = int(max_entry.get())
                     for i in range(n):
                         size = random.randint(mn, mx)
-                        self.custom_tasks.append(Task(size, "normal", i * 0.05))
+                        self.custom_tasks.append(Task(size, "normal", arrival_times[i]))
                 
                 modal.destroy()
                 self._show_info("Tareas Configuradas", f"{n} tareas generadas correctamente")
@@ -432,7 +445,7 @@ class SimulatorApp(ctk.CTk):
     def _config_arrival_modal(self):
         modal = ctk.CTkToplevel(self)
         modal.title("Configurar Llegada de Tareas")
-        modal.geometry("450x450")
+        modal.geometry("450x500")
         modal.transient(self)
         modal.grab_set()
         
@@ -443,19 +456,24 @@ class SimulatorApp(ctk.CTk):
         form.pack(fill="both", expand=True, padx=20, pady=(0, 10))
         
         ctk.CTkLabel(form, text="Tipo de Llegada", font=ctk.CTkFont(size=13, weight="bold")).pack(pady=(15, 5))
-        arrival_var = ctk.StringVar(value="Constante")
-        arrival_combo = ctk.CTkComboBox(form, values=["Constante", "Picos de Carga"], 
+        arrival_var = ctk.StringVar(value="Instantánea")
+        arrival_combo = ctk.CTkComboBox(form, values=["Instantánea", "Constante", "Picos de Carga"], 
                                        variable=arrival_var, state="readonly", width=250)
         arrival_combo.pack(pady=(0, 15))
         
         config_frame = ctk.CTkFrame(form, fg_color=self.colors['bg_tertiary'])
         config_frame.pack(fill="x", padx=15, pady=(0, 15))
         
+        # Frame para llegada instantánea
+        instant_frame = ctk.CTkFrame(config_frame, fg_color="transparent")
+        ctk.CTkLabel(instant_frame, text="Todas las tareas llegan al tiempo 0\n(Asignación inmediata)", 
+                    font=ctk.CTkFont(size=11), justify="center").pack(pady=15)
+        
         constant_frame = ctk.CTkFrame(config_frame, fg_color="transparent")
         ctk.CTkLabel(constant_frame, text="Tareas por Segundo", 
                     font=ctk.CTkFont(size=12)).pack(pady=(10, 5))
         tasks_per_sec = ctk.CTkEntry(constant_frame, width=200)
-        tasks_per_sec.insert(0, "1")
+        tasks_per_sec.insert(0, "20")
         tasks_per_sec.pack(pady=(0, 10))
         
         peaks_frame = ctk.CTkFrame(config_frame, fg_color="transparent")
@@ -485,10 +503,13 @@ class SimulatorApp(ctk.CTk):
         peaks_entry.pack(pady=(0, 10))
         
         def update_config(*args):
+            instant_frame.pack_forget()
             constant_frame.pack_forget()
             peaks_frame.pack_forget()
             
-            if arrival_var.get() == "Constante":
+            if arrival_var.get() == "Instantánea":
+                instant_frame.pack(fill="x")
+            elif arrival_var.get() == "Constante":
                 constant_frame.pack(fill="x")
             else:
                 peaks_frame.pack(fill="x")
@@ -498,14 +519,28 @@ class SimulatorApp(ctk.CTk):
         
         def save_config():
             try:
-                if arrival_var.get() == "Constante":
+                if arrival_var.get() == "Instantánea":
+                    self.arrival_config = {'type': 'instant'}
+                    self._show_info("Configuración Guardada", 
+                                  "Llegada instantánea: Todas las tareas al tiempo 0")
+                elif arrival_var.get() == "Constante":
                     rate = float(tasks_per_sec.get())
+                    self.arrival_config = {
+                        'type': 'constant',
+                        'rate': rate
+                    }
                     self._show_info("Configuración Guardada", 
                                   f"Llegada constante: {rate} tareas/segundo")
                 else:
                     intensity = int(intensity_entry.get())
                     duration = int(duration_slider.get())
                     num_peaks = int(peaks_entry.get())
+                    self.arrival_config = {
+                        'type': 'peaks',
+                        'intensity': intensity,
+                        'duration': duration,
+                        'num_peaks': num_peaks
+                    }
                     self._show_info("Configuración Guardada", 
                                   f"Picos de carga:\n- Intensidad: {intensity} tareas/tick\n- Duración: {duration}s\n- Cantidad: {num_peaks}")
                 modal.destroy()
@@ -515,6 +550,45 @@ class SimulatorApp(ctk.CTk):
         ctk.CTkButton(modal, text="Guardar Configuración de Llegada", command=save_config,
                      fg_color=self.colors['blue'], hover_color=self.colors['blue_hover'],
                      width=250, height=40).pack(pady=20)
+    
+    def _generate_arrival_times(self, num_tasks):
+        """Genera los tiempos de llegada según la configuración"""
+        arrival_times = []
+        
+        if self.arrival_config['type'] == 'instant':
+            # Todas las tareas llegan al tiempo 0
+            arrival_times = [0.0] * num_tasks
+            
+        elif self.arrival_config['type'] == 'constant':
+            # Llegada constante: distribuir uniformemente
+            rate = self.arrival_config['rate']  # tareas por segundo
+            interval = 1.0 / rate  # segundos entre tareas
+            for i in range(num_tasks):
+                arrival_times.append(i * interval)
+                
+        elif self.arrival_config['type'] == 'peaks':
+            # Picos de carga
+            intensity = self.arrival_config['intensity']  # tareas por tick (0.1s)
+            duration = self.arrival_config['duration']  # segundos
+            num_peaks = self.arrival_config['num_peaks']
+            
+            tasks_per_peak = num_tasks // num_peaks
+            current_time = 0.0
+            
+            for peak in range(num_peaks):
+                # Generar tareas para este pico
+                for i in range(tasks_per_peak):
+                    arrival_times.append(current_time + (i * 0.1 / intensity))
+                
+                # Espacio entre picos
+                current_time += duration + 2.0  # 2 segundos de pausa entre picos
+            
+            # Tareas restantes
+            remaining = num_tasks - len(arrival_times)
+            for i in range(remaining):
+                arrival_times.append(current_time + (i * 0.1 / intensity))
+        
+        return arrival_times
     
     def _show_start_view(self):
         if self.simulation_running:
