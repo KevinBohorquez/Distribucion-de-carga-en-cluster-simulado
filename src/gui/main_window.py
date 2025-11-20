@@ -67,7 +67,6 @@ class SimulatorApp(ctk.CTk):
             if not os.path.exists(data_path):
                 data_path = os.path.join('data', 'escenarios_simulados_actualizado.xlsx')
             self.scenario_loader = ScenarioLoader(data_path)
-            print(f"✓ Escenarios cargados desde: {data_path}")
         except Exception as e:
             print(f"Error: {e}")
             self.scenario_loader = None

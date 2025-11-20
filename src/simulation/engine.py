@@ -104,9 +104,8 @@ class SimulationEngine:
         remaining_tasks = []
         
         for task in self.pending_tasks:
-            # Convertir arrival_time (en segundos) a milisegundos
-            arrival_time_ms = task.arrival_time * 1000
-            if arrival_time_ms <= self.simulation_time:
+            # arrival_time ya está en milisegundos desde el constructor de Task
+            if task.arrival_time <= self.simulation_time:
                 tasks_to_assign.append(task)
             else:
                 remaining_tasks.append(task)
