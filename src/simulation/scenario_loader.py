@@ -57,7 +57,6 @@ class ScenarioLoader:
         
         # Cargar nodos
         nodes = self._load_nodes(scenario_name)
-        
         # Cargar tareas
         tasks = self._load_tasks(scenario_name)
         
@@ -131,5 +130,4 @@ SCENARIO_DESCRIPTIONS = {
 
 
 def get_scenario_description(scenario_name: str) -> str:
-    """Obtiene la descripción de un escenario"""
     return SCENARIO_DESCRIPTIONS.get(scenario_name, scenario_name)

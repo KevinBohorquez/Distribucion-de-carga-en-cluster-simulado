@@ -6,16 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="d92c0af0-b94e-4b99-9a30-c2a941e8528f" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analisis_resultados.docx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/analyze_results.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/latex_tables/table_avg_latency.tex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/latex_tables/table_cpu_utilization.tex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/latex_tables/table_load_variance.tex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/latex_tables/table_makespan.tex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/resultados_experimentos_formatted.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/results_tables.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/statistical_report.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_simulation.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/batch_experiments.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/simulation/scenario_loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/simulation/scenario_loader.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,7 +104,7 @@
       <workItem from="1763705634402" duration="293000" />
       <workItem from="1764034480734" duration="1270000" />
       <workItem from="1764100338576" duration="1929000" />
-      <workItem from="1764180462919" duration="760000" />
+      <workItem from="1764180462919" duration="3906000" />
     </task>
     <servers />
   </component>
@@ -124,6 +116,6 @@
     <SUITE FILE_PATH="coverage/simulador_balanceo_carga$heatmap.coverage" NAME="heatmap Coverage Results" MODIFIED="1764101698947" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/simulador_balanceo_carga$test_simulation.coverage" NAME="test_simulation Coverage Results" MODIFIED="1764180585085" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/simulador_balanceo_carga$batch_experiments.coverage" NAME="batch_experiments Coverage Results" MODIFIED="1763667444842" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/simulador_balanceo_carga$main.coverage" NAME="main Coverage Results" MODIFIED="1764180663556" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/simulador_balanceo_carga$main.coverage" NAME="main Coverage Results" MODIFIED="1764183195689" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
